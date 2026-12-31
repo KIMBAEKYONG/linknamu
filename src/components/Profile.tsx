@@ -15,7 +15,7 @@ export default function Profile({ name, bio, image }: ProfileProps) {
         width={144}
         height={144}
         loading="eager"
-        className="size-36 rounded-full object-cover"
+        className="size-36 rounded-full object-cover object-top"
       />
       <h1 className="mt-5 text-2xl font-bold">{name}</h1>
       <p className="mt-2 text-zinc-600 dark:text-zinc-400">{bio}</p>

@@ -7,7 +7,7 @@ export type LinkItem = {
 export const profile = {
   name: "김백용",
   bio: "세계 최강 일잘러",
-  image: "/profile-placeholder.svg",
+  image: "/profile.jpg",
 };
 
 export const links: LinkItem[] = [
