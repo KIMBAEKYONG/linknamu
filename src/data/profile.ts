@@ -1,5 +1,7 @@
 // 보여 주기용 더미 값입니다. 실제 내용은 이 파일만 수정하면 됩니다.
 export type LinkItem = {
+  // 클릭 수를 저장하는 키입니다. 바꾸면 클릭 수가 0부터 다시 시작합니다.
+  id: string;
   title: string;
   url: string;
 };
@@ -11,7 +13,7 @@ export const profile = {
 };
 
 export const links: LinkItem[] = [
-  { title: "GitHub", url: "https://github.com" },
-  { title: "LinkedIn", url: "https://www.linkedin.com" },
-  { title: "Blog", url: "https://example.com" },
+  { id: "github", title: "GitHub", url: "https://github.com" },
+  { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
+  { id: "blog", title: "Blog", url: "https://example.com" },
 ];
